@@ -31,7 +31,7 @@
 
     h1 {
       text-align: center;
-      font-size: 28px;
+      font-size: 28px;  
       font-weight: 700;
       color: #000;
       margin-bottom: 48px;

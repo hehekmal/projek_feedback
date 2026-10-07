@@ -21,7 +21,7 @@
       background: linear-gradient(to bottom, #cfe034 0%, #bfe635 35%, #36d131 70%, #87f14a 100%);
       background-attachment: fixed;
       padding: 48px 20px 64px;
-    }
+    } 
 
     .container {
       width: 100%;
