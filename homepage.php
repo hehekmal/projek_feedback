@@ -66,7 +66,7 @@
         <p class="desc">Akan kami jawab umpan balik kalian</p>
     </div>
     <tr>
-        <a href="feedback-form.php" class="kks" style="background-color: red;">Kritik</a>
+        <a href="kritik.php" class="kks" style="background-color: red;">Kritik</a>
         <a href="feedback-form.php" class="kks" style="background-color: rgb(255, 183, 0);">Kesan</a>
         <a href="feedback-form.php" class="kks" style="background-color: rgb(0, 180, 0);">Saran</a>
     </tr>
