@@ -67,8 +67,8 @@
     </div>
     <tr>
         <a href="kritik.php" class="kks" style="background-color: red;">Kritik</a>
-        <a href="feedback-form.php" class="kks" style="background-color: rgb(255, 183, 0);">Kesan</a>
-        <a href="feedback-form.php" class="kks" style="background-color: rgb(0, 180, 0);">Saran</a>
+        <a href="kesan.php" class="kks" style="background-color: rgb(255, 183, 0);">Kesan</a>
+        <a href="saran.php" class="kks" style="background-color: rgb(0, 180, 0);">Saran</a>
     </tr>
 </body>
 
