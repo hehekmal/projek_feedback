@@ -58,7 +58,10 @@
       color: #222;
       background: #d9d9d9;
       border: none;
-      border-radius: 16px;
+      border-top-left-radius: 0px;
+      border-top-right-radius: 16px;
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
       padding: 14px 18px;
       box-shadow: 0 3px 4px rgba(0, 0, 0, 0.45);
     }
@@ -121,6 +124,8 @@
         <label for="umpan_balik">Umpan Balik:</label>
         <textarea id="umpan_balik" name="umpan_balik"></textarea>
       </div>
+        <input type="submit" name="submit">
+
     </form>
   </main>
 </body>
