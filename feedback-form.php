@@ -13,7 +13,7 @@ $jenis = $_GET['jenis'];
 <body class="<?php echo $jenis ?>">
   <main class="container">
     <h1><?php echo $jenis ?></h1>
-
+    <button onclick="history.back()" class="back">Kembali</button>
     <form action="add-action.php" method="post">
       <input type="hidden" name="jenis" value="<?php echo $jenis ?>">
       <div class="field">

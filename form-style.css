@@ -45,7 +45,24 @@
       font-size: 28px;
       font-weight: 700;
       color: #000;
-      margin-bottom: 48px;
+      margin-bottom: 30px;
+    }
+
+    button.back{
+      font-family: inherit;
+      color: #222;
+      background: rgb(220, 220, 220);
+      border: none;
+      border-radius: 16px;
+      padding: 8px;
+      box-shadow: 0 3px 4px grey;
+      margin-bottom: 10px;
+    }
+
+    button:hover{
+      box-shadow: -1px 3px 4px grey;
+      font-weight: bold;
+      background: rgb(150, 150, 150);
     }
 
     .field {
