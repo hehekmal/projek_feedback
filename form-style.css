@@ -60,7 +60,7 @@
       margin: 0 0 2px 4px;
     }
 
-    input,
+    input.inp,
     textarea {
       display: block;
       width: 100%;
@@ -77,8 +77,26 @@
       box-shadow: 0 3px 4px rgba(0, 0, 0, 0.45);
     }
 
-    input {
+    input.inp {
       height: 68px;
+    }
+    
+    input.submit{
+      font-family: inherit;
+      font-weight: bold;
+      font-size: 15px;
+      color: #222;
+      background: white;
+      border: none;
+      border-radius: 16px;
+      padding: 10px 15px;
+      box-shadow: 0 3px 4px rgba(0, 0, 0, 0.5);
+      margin-left: 85%;
+    }
+
+    input.submit:hover{
+      background: rgb(200, 200, 200);
+      box-shadow: 0 3px 4px rgba(0, 0, 0, 1);
     }
 
     textarea {

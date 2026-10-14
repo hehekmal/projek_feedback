@@ -17,24 +17,24 @@ $jenis = $_GET['jenis'];
     <form action="add-action.php" method="post">
       <div class="field">
         <label for="nama">Nama:</label>
-        <input type="text" id="nama" name="nama" autocomplete="name">
+        <input type="text" id="nama" name="nama" autocomplete="name"  class="inp">
       </div>
 
       <div class="field">
         <label for="kelas">Kelas:</label>
-        <input type="text" id="kelas" name="kelas">
+        <input type="text" id="kelas" name="kelas" class="inp">
       </div>
 
       <div class="field">
         <label for="tujuan">Tujuan:</label>
-        <input type="text" id="tujuan" name="tujuan">
+        <input type="text" id="tujuan" name="tujuan" class="inp">
       </div>
 
       <div class="field">
         <label for="umpan_balik">Umpan Balik:</label>
-        <textarea id="umpan_balik" name="umpan_balik"></textarea>
+        <textarea id="umpanBalik" name="umpanBalik"></textarea>
       </div>
-      <input type="submit" name="submit">
+      <input type="submit" name="submit" class="submit">
 
     </form>
   </main>

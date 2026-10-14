@@ -68,7 +68,7 @@
     <tr>
         <a href="feedback-form.php?jenis=Kritik" class="kks" style="background-color: red;">Kritik</a>
         <a href="feedback-form.php?jenis=Kesan" class="kks" style="background-color: rgb(255, 183, 0);">Kesan</a>
-        <a href="feedback-form.php?jenisk=Saran" class="kks" style="background-color: rgb(0, 180, 0);">Saran</a>
+        <a href="feedback-form.php?jenis=Saran" class="kks" style="background-color: rgb(0, 180, 0);">Saran</a>
     </tr>
 </body>
 
