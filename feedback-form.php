@@ -15,9 +15,10 @@ $jenis = $_GET['jenis'];
     <h1><?php echo $jenis ?></h1>
 
     <form action="add-action.php" method="post">
+      <input type="hidden" name="jenis" value="<?php echo $jenis ?>">
       <div class="field">
         <label for="nama">Nama:</label>
-        <input type="text" id="nama" name="nama" autocomplete="name"  class="inp">
+        <input type="text" id="nama" name="nama" autocomplete="name" class="inp">
       </div>
 
       <div class="field">
