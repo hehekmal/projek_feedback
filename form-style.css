@@ -51,18 +51,22 @@
     button.back{
       font-family: inherit;
       color: #222;
-      background: rgb(220, 220, 220);
+      background: rgba(255, 255, 255, 0.5);
       border: none;
-      border-radius: 16px;
+      border-top-left-radius: 100%;
+      border-bottom-left-radius: 100%;
+      border-top-right-radius: 6px;
+      border-bottom-right-radius: 6px;
       padding: 8px;
+      padding-left: 20px;
       box-shadow: 0 3px 4px grey;
       margin-bottom: 10px;
     }
 
-    button:hover{
+    button.back:hover{
       box-shadow: -1px 3px 4px grey;
       font-weight: bold;
-      background: rgb(150, 150, 150);
+      background: rgba(255, 255, 255, 0.75);
     }
 
     .field {
