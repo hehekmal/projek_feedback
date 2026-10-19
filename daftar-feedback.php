@@ -11,6 +11,7 @@
         h1 {
             color: #8B0000;
             font-family: sans-serif;
+            text-align: center;
         }
 
         div.daftar {
