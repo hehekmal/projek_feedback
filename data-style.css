@@ -1,0 +1,130 @@
+body {
+    background-image: linear-gradient(to bottom, #00FF40, #D2DD40, #D25454);
+    /* text-align: center; */
+    font-family: sans-serif;
+}
+
+h1 {
+    color: #8B0000;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+div.daftar {
+    background-color: #00bbff9a;
+    width: 80%;
+    padding: 20px;
+    margin: auto;
+    box-shadow: 4px 8px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    margin: 30px auto;
+}
+
+.fromNtype {
+    display: flex;
+    flex-direction: row;
+}
+
+div.from {
+    flex: 75%;
+    text-align: start;
+    color: white;
+}
+
+div.typeFB {
+    /* background-color: rebeccapurple; */
+    /* display: flex;
+            flex-direction: row-reverse;*/
+    flex: 25%;
+    text-align: end;
+    line-height: 15px;
+}
+
+b.typeFBKritik {
+    padding-bottom: 3px;
+    padding-top: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 20px;
+    color: white;
+    background-color: red;
+}
+
+b.typeFBKesan {
+    padding-bottom: 3px;
+    padding-top: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(255, 183, 0);
+}
+
+b.typeFBSaran {
+    padding-bottom: 3px;
+    padding-top: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 20px;
+    color: white;
+    background-color: lime;
+}
+
+p.purpose {
+    font-size: 10px;
+    color: #16166B;
+}
+
+p.FBmessage {
+    font-size: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 20px;
+    color: black;
+}
+
+p.FBanswer {
+    font-size: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 20px;
+}
+
+input.applyFilter {
+    background-color: rgb(0, 64, 255);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 1px 3px 3px rgba(0, 0, 0, 0.5);
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    margin-left: 0px;
+    border-radius: 4px;
+    border-style: none;
+}
+
+input.applyFilter:hover {
+    background-color: rgb(0, 50, 200);
+    padding-left: 6px;
+    padding-right: 6px;
+    margin-left: 2px;
+}
+
+select.typeFilter {
+    background-color: white;
+    color: rgb(0, 64, 255);
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 1px 3px 3px rgba(0, 0, 0, 0.5);
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    margin-left: 0px;
+    border-radius: 4px;
+    border-color: rgb(0, 64, 255);
+    border-style: solid;
+    border-width: 2px;
+}
