@@ -3,9 +3,16 @@ body {
     /* text-align: center; */
     font-family: sans-serif;
 }
+a.home{
+    align-items: center;
+    background-color: yellow;
+    color: green;
+    padding: 10px;
+}
 
 h1 {
     color: #8B0000;
+    margin: 25px;
     font-family: sans-serif;
     text-align: center;
 }

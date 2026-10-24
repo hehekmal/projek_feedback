@@ -20,9 +20,13 @@ if (isset($_POST['jenis'])) {
 
 <body>
     <h1>DATA FEEDBACK</h1>
-    <form action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>" method="POST">
+    <a href="homepage.php" class="home">Beranda</a>
+    <form style="margin-left: 20px; margin-top: 20px;" action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>"
+        method="POST">
         <select name="jenis" class="typeFilter">
-            <option value="<?php echo $jenis ?>" hidden="true"><?php echo $jenis ?></option>
+            <option value="<?php echo $jenis ?>" hidden="true">
+                <?php echo $jenis ?>
+            </option>
             <option value="Semua">Semua</option>
             <option value="Kritik">Kritik</option>
             <option value="Kesan">Kesan</option>
@@ -48,33 +52,33 @@ if (isset($_POST['jenis'])) {
     }
     while ($dfb = mysqli_fetch_array($data)) {
     ?>
-        <div class="daftar">
-            <div class="fromNtype">
-                <div class="from">
-                    <b>Dari
-                        <?php echo $dfb['nama'] ?> Kelas
-                        <?php echo $dfb['kelas'] ?>
+    <div class="daftar">
+        <div class="fromNtype">
+            <div class="from">
+                <b>Dari
+                    <?php echo $dfb['nama'] ?> Kelas
+                    <?php echo $dfb['kelas'] ?>
+                </b>
+                <p class="FBmessage">
+                    <?php echo $dfb['umpanBalik'] ?>
+                </p>
+                <b style="color: black; font-size: 15px;">Jawab</b>
+                <p class="FBanswer" style="color: black;">
+                    <?php echo $dfb['jawab'] ?>
+                </p>
+            </div>
+            <div class="typeFB">
+                <div>
+                    <b class="typeFB<?php echo $dfb['jenisUmpanBalik'] ?>">
+                        <?php echo $dfb['jenisUmpanBalik'] ?>
                     </b>
-                    <p class="FBmessage">
-                        <?php echo $dfb['umpanBalik'] ?>
+                    <p class="purpose">Tujuan:
+                        <?php echo $dfb['tujuan'] ?>
                     </p>
-                    <b style="color: black; font-size: 15px;">Jawab</b>
-                    <p class="FBanswer" style="color: black;">
-                        <?php echo $dfb['jawab'] ?>
-                    </p>
-                </div>
-                <div class="typeFB">
-                    <div>
-                        <b class="typeFB<?php echo $dfb['jenisUmpanBalik'] ?>">
-                            <?php echo $dfb['jenisUmpanBalik'] ?>
-                        </b>
-                        <p class="purpose">Tujuan:
-                            <?php echo $dfb['tujuan'] ?>
-                        </p>
-                    </div>
                 </div>
             </div>
         </div>
+    </div>
     <?php } ?>
 </body>
 
