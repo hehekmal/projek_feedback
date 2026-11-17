@@ -3,7 +3,8 @@ body {
     /* text-align: center; */
     font-family: sans-serif;
 }
-a.home{
+
+a.home {
     align-items: center;
     border-radius: 15px;
     background-color: cyan;
@@ -13,10 +14,12 @@ a.home{
     text-decoration-line: none;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
-a.home:hover{
+
+a.home:hover {
     background-color: rgb(0, 200, 200);
     color: #dd0000;
 }
+
 h1 {
     color: #8B0000;
     margin: 25px;
