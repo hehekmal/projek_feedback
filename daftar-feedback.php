@@ -7,10 +7,10 @@
 </head>
 <?php
 include "connect.php";
-$dataAll = mysqli_query($connect, "select * from datafeedback");
-$dataKritik = mysqli_query($connect, "select * from datafeedback where jenisUmpanBalik='Kritik'");
-$dataKesan = mysqli_query($connect, "select * from datafeedback where jenisUmpanBalik='Kesan'");
-$dataSaran = mysqli_query($connect, "select * from datafeedback where jenisUmpanBalik='Saran'");
+$dataAll = mysqli_query($connect, "select * from datafeedback order by id desc");
+$dataKritik = mysqli_query($connect, "select * from datafeedback where jenisUmpanBalik='Kritik' order by id desc");
+$dataKesan = mysqli_query($connect, "select * from datafeedback where jenisUmpanBalik='Kesan' order by id desc");
+$dataSaran = mysqli_query($connect, "select * from datafeedback where jenisUmpanBalik='Saran' order by id desc");
 if (isset($_POST['jenis'])) {
     $jenis = $_POST['jenis'];
 } else {
@@ -18,7 +18,7 @@ if (isset($_POST['jenis'])) {
 }
 ?>
 
-<body>
+<body>  
     <h1>DATA FEEDBACK</h1>
     <a href="homepage.php" class="home">Beranda</a>
     <form style="margin-left: 20px; margin-top: 20px;" action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>"
@@ -52,33 +52,33 @@ if (isset($_POST['jenis'])) {
     }
     while ($dfb = mysqli_fetch_array($data)) {
     ?>
-    <div class="daftar">
-        <div class="fromNtype">
-            <div class="from">
-                <b>Dari
-                    <?php echo $dfb['nama'] ?> Kelas
-                    <?php echo $dfb['kelas'] ?>
-                </b>
-                <p class="FBmessage">
-                    <?php echo $dfb['umpanBalik'] ?>
-                </p>
-                <b style="color: black; font-size: 15px;">Jawab</b>
-                <p class="FBanswer" style="color: black;">
-                    <?php echo $dfb['jawab'] ?>
-                </p>
-            </div>
-            <div class="typeFB">
-                <div>
-                    <b class="typeFB<?php echo $dfb['jenisUmpanBalik'] ?>">
-                        <?php echo $dfb['jenisUmpanBalik'] ?>
+        <div class="daftar">
+            <div class="fromNtype">
+                <div class="from">
+                    <b>Dari
+                        <?php echo $dfb['nama'] ?> Kelas
+                        <?php echo $dfb['kelas'] ?>
                     </b>
-                    <p class="purpose">Tujuan:
-                        <?php echo $dfb['tujuan'] ?>
+                    <p class="FBmessage">
+                        <?php echo $dfb['umpanBalik'] ?>
                     </p>
+                    <b style="color: black; font-size: 15px;">Jawab</b>
+                    <p class="FBanswer" style="color: black;">
+                        <?php echo $dfb['jawab'] ?>
+                    </p>
+                </div>
+                <div class="typeFB">
+                    <div>
+                        <b class="typeFB<?php echo $dfb['jenisUmpanBalik'] ?>">
+                            <?php echo $dfb['jenisUmpanBalik'] ?>
+                        </b>
+                        <p class="purpose">Tujuan:
+                            <?php echo $dfb['tujuan'] ?>
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
     <?php } ?>
 </body>
 
