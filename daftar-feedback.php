@@ -6,6 +6,7 @@
     </style>
 </head>
 <?php
+session_start();
 include "connect.php";
 $dataAll = mysqli_query($connect, "select * from datafeedback order by id desc");
 $dataKritik = mysqli_query($connect, "select * from datafeedback where jenisUmpanBalik='Kritik' order by id desc");
@@ -34,6 +35,7 @@ if (isset($_POST['jenis'])) {
         </select>
         <input type="submit" name="submit" value="Terapkan" class="applyFilter">
     </form>
+
     <?php
     $data = $dataAll;
     switch ($jenis) {
@@ -92,9 +94,11 @@ if (isset($_POST['jenis'])) {
                                 }
                                 ?> -->
                     </div>
+                    <?php if(isset($_SESSION["id"])){?>
                     <div>
                         <a href="menjawab.php" class="answerButton">Jawab</a>
                     </div>
+                    <?php } ?>
                 </div>
             </div>
         </div>

@@ -6,7 +6,8 @@
 
 <body>
     <br>
-    <div style="text-align: end; width: 100%;">
+    <div style="text-align: center; width: 100%; display: flex; justify-content: space-between;">
+        <a href="login.php" class="listfeedback">Login</a>
         <a href="daftar-feedback.php" class="listfeedback">Feedback</a>
     </div>
     <div class="identifydiv">
