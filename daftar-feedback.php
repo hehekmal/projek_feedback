@@ -18,7 +18,7 @@ if (isset($_POST['jenis'])) {
 }
 ?>
 
-<body>  
+<body>
     <h1>DATA FEEDBACK</h1>
     <a href="homepage.php" class="home">Beranda</a>
     <form style="margin-left: 20px; margin-top: 20px;" action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>"
@@ -63,8 +63,18 @@ if (isset($_POST['jenis'])) {
                         <?php echo $dfb['umpanBalik'] ?>
                     </p>
                     <b style="color: black; font-size: 15px;">Jawab</b>
-                    <p class="FBanswer" style="color: black;">
-                        <?php echo $dfb['jawab'] ?>
+                    <p class="FBanswer" style="color: <?php if ($dfb['jawab'] == '') {
+                                                            echo "red";
+                                                        } else {
+                                                            echo "black";
+                                                        }
+                                                        ?>;">
+                        <?php if ($dfb['jawab'] == '') {
+                            echo "Belum ada jawaban";
+                        } else {
+                            echo $dfb['jawab'];
+                        }
+                        ?>
                     </p>
                 </div>
                 <div class="typeFB">
@@ -75,6 +85,15 @@ if (isset($_POST['jenis'])) {
                         <p class="purpose">Tujuan:
                             <?php echo $dfb['tujuan'] ?>
                         </p>
+                        <!-- <?php if ($dfb['jawab'] == '') {
+                                    echo "Belum ada jawaban";
+                                } else {
+                                    echo $dfb['jawab'];
+                                }
+                                ?> -->
+                    </div>
+                    <div>
+                        <a href="menjawab.php" class="answerButton">Jawab</a>
                     </div>
                 </div>
             </div>
