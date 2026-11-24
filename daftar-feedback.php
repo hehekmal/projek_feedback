@@ -25,7 +25,7 @@ if (isset($_POST['jenis'])) {
     <form style="margin-left: 20px; margin-top: 20px;" action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>"
         method="POST">
         <div style="display: flex;  width: 90%;">
-            <div style="flex: 10%;">
+            <div style="flex: 50%;">
                 <select name="jenis" class="typeFilter">
                     <option value="<?php echo $jenis ?>" hidden="true">
                         <?php echo $jenis ?>
@@ -37,7 +37,7 @@ if (isset($_POST['jenis'])) {
                 </select>
                 <input type="submit" name="submit" value="Terapkan" class="applyFilter">
             </div>
-            <div style="flex: 10%; text-align: end;">
+            <div style="flex: 50%; text-align: end;">
                     <?php if (isset($_SESSION["id"])) { ?>
                 <b style="text-align: end;">Halo, <?php echo $_SESSION['username'] ?></b>
                 <?php } ?>
