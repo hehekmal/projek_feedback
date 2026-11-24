@@ -6,7 +6,7 @@ $jenis = $_GET['jenis'];
 
 <head>
   <meta charset="UTF-8">
-  <link rel="stylesheet" type="text/css" href="form-style.css">
+  <link rel="stylesheet" type="text/css" href="styles/form-style.css">
   <title><?php echo $jenis ?></title>
 </head>
 

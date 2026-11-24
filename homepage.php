@@ -1,7 +1,7 @@
 <html>
 
 <head>
-    <link rel="stylesheet" href="home-style.css" type="text/css">
+    <link rel="stylesheet" href="styles/home-style.css" type="text/css">
 </head>
 
 <body>
