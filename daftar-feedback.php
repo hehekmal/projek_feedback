@@ -22,9 +22,9 @@ if (isset($_POST['jenis'])) {
 <body>
     <h1>DATA FEEDBACK</h1>
     <a href="homepage.php" class="home">Beranda</a>
-    <form style="margin-left: 20px; margin-top: 20px; display;" action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>"
+    <form style="margin-left: 20px; margin-top: 20px;" action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>"
         method="POST">
-        <div style="display: flex;">
+        <div style="display: flex;  width: 90%;">
             <div style="flex: 10%;">
                 <select name="jenis" class="typeFilter">
                     <option value="<?php echo $jenis ?>" hidden="true">
