@@ -34,6 +34,7 @@ if (isset($_POST['jenis'])) {
             <option value="Saran">Saran</option>
         </select>
         <input type="submit" name="submit" value="Terapkan" class="applyFilter">
+        <b style="text-align: end;">Halo, <?php echo $_SESSION['username'] ?></b>
     </form>
 
     <?php

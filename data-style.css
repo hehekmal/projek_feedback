@@ -47,7 +47,7 @@ div.daftar {
     border: 1px solid #E2E8F0;
     border-left: 6px solid #64748B;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    box-shadow: 5px 10px 12px rgba(15, 23, 42, 0.75);
 }
 
 /* garis di sisi kiri kartu mengikuti jenis umpan balik */
