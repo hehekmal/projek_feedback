@@ -38,8 +38,8 @@ if (isset($_POST['jenis'])) {
                 <input type="submit" name="submit" value="Terapkan" class="applyFilter">
             </div>
             <div style="flex: 50%; text-align: end;">
-                    <?php if (isset($_SESSION["id"])) { ?>
-                <b style="text-align: end;">Halo, <?php echo $_SESSION['username'] ?></b>
+                <?php if (isset($_SESSION["id"])) { ?>
+                    <b style="text-align: end;">Halo, <?php echo $_SESSION['username'] ?></b>
                 <?php } ?>
             </div>
         </div>
@@ -106,7 +106,11 @@ if (isset($_POST['jenis'])) {
                     </div>
                     <?php if (isset($_SESSION["id"])) { ?>
                         <div>
-                            <a href="menjawab.php" class="answerButton">Jawab</a>
+                            <a href="menjawab.php?id=<?php echo $dfb['id'] ?>" class="answerButton"><?php if ($dfb['jawab'] == "") {
+                                                                                                        echo "Jawab";
+                                                                                                    }else{
+                                                                                                        echo "Edit";
+                                                                                                    } ?></a>
                         </div>
                     <?php } ?>
                 </div>
