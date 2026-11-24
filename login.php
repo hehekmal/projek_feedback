@@ -27,15 +27,9 @@ if (isset($_POST['username']) && isset($_POST['password'])) {
 ?>
 
 <head>
-    <link rel="stylesheet" href="form-style.css" type="text/css">
+    <link rel="stylesheet" href="styles/login.css" type="text/css">
     <style type="text/css">
-        body {
-            min-height: 100vh;
-            font-family: "Inter", "Segoe UI", Arial, sans-serif;
-            background: linear-gradient(to bottom, white, lime);
-            background-attachment: fixed;
-            padding: 48px 20px 64px;
-        }
+       
     </style>
 </head>
 
