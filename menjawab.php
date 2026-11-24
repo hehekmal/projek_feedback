@@ -20,18 +20,20 @@ if (isset($_POST['jawab'])) {
 
 <body>
     <form action="menjawab.php?id=<?php echo $FBid ?>" method="post">
-    <h1>Jawab</h1>
-    <p>Jawab feedback</p>
-    <div class="field">
-        <input type="text" name="jawab" class="inp">
-    </div>
-    <span style="color: red; font-size: small;"><?php echo $pesan; ?></span>
-    <!-- <p>Penjawab</p>
+        <h1>Jawab</h1>
+        <p>Jawab feedback</p>
+        <div class="field">
+            <input type="text" name="jawab" class="inp">
+        </div>
+        <span style="color: red; font-size: small;"><?php echo $pesan; ?></span>
+        <!-- <p>Penjawab</p>
     <div class="field">
     <input type="text" name="" class="inp"> -->
-    <input type="submit" name="submit" class="submit">
-    </div>
-</form>
+        <input type="submit" name="submit" class="submit">
+        </div>
+        <br>
+        <a href="daftar-feedback.php" class="back">Kembali</a>
+    </form>
 </body>
 
 </html>
