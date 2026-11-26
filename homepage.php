@@ -1,4 +1,7 @@
 <html>
+<?php
+session_start();
+?>
 
 <head>
     <link rel="stylesheet" href="styles/home-style.css" type="text/css">
@@ -7,7 +10,11 @@
 <body>
     <br>
     <div style="text-align: center; width: 100%; display: flex; justify-content: space-between;">
-        <a href="login.php" class="listfeedback">Login</a>
+        <?php if (isset($_SESSION["id"])) { ?>
+            <b style="text-align: end;">Halo, <?php echo $_SESSION['username'] ?></b>
+        <?php } else { ?>
+            <a href="login.php" class="listfeedback">Login</a>
+        <?php } ?>
         <a href="daftar-feedback.php" class="listfeedback">Feedback</a>
     </div>
     <div class="identifydiv">
